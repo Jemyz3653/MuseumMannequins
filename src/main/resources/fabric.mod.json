@@ -1,7 +1,7 @@
 {
   "schemaVersion": 1,
   "id": "museummannequins",
-  "version": "${version}",
+  "version": "1.0.2+26.4",
   "name": "Museum Mannequins",
   "description": "Poseable animal and mob museum displays with optional glass cases.",
   "authors": [
@@ -22,9 +22,9 @@
     ]
   },
   "depends": {
-    "fabricloader": ">=0.19.5",
-    "minecraft": "26.3",
+    "fabricloader": ">=0.20.1",
+    "minecraft": "26.4",
     "java": ">=25",
-    "fabric-api": ">=0.163.0+26.3"
+    "fabric-api": ">=0.169.3"
   }
 }

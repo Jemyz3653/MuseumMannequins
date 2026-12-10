@@ -8,10 +8,15 @@
   "museummannequins.stride": "Поза конечн.",
   "museummannequins.apply": "Применить",
   "museummannequins.sent": "Отправлено серверу",
-  "museummannequins.invalid": "Введите числа",
+  "museummannequins.invalid": "Проверьте числа и допустимый диапазон.",
   "museummannequins.pose.0": "Стоя",
   "museummannequins.pose.1": "Сидя",
   "museummannequins.pose.2": "Пригнувшись",
   "museummannequins.pose.3": "Сон",
-  "museummannequins.pose.4": "Плавание"
+  "museummannequins.pose.4": "Плавание",
+  "museummannequins.scale": "Масштаб",
+  "museummannequins.offset": "Высота",
+  "museummannequins.fit_case": "Подогнать в витрину",
+  "museummannequins.natural_size": "Натуральный размер",
+  "museummannequins.scale_hint": "Масштаб: 0.05–8; высота: −4–8 блоков"
 }

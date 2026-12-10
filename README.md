@@ -1,3 +1,11 @@
+## Minecraft 26.4 — 1.0.2+26.4
+
+Keeps model fitting, scale and pose fixes; updates renderer registration and GUI extraction.
+
+Requires Java 25, Fabric Loader 0.20.1+, and Fabric API 0.169.3+26.4 for Minecraft 26.4.
+
+[Download the 26.4 JAR](releases/museummannequins-1.0.2+26.4.jar?raw=true).
+
 # Museum Mannequins 1.0.0
 
 Poseable mob and animal displays with an optional glass case.

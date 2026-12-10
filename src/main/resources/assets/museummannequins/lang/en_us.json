@@ -8,10 +8,15 @@
   "museummannequins.stride": "Limb pose",
   "museummannequins.apply": "Apply",
   "museummannequins.sent": "Sent to server",
-  "museummannequins.invalid": "Enter valid numbers",
+  "museummannequins.invalid": "Check numbers and allowed ranges.",
   "museummannequins.pose.0": "Standing",
   "museummannequins.pose.1": "Sitting",
   "museummannequins.pose.2": "Crouching",
   "museummannequins.pose.3": "Sleeping",
-  "museummannequins.pose.4": "Swimming"
+  "museummannequins.pose.4": "Swimming",
+  "museummannequins.scale": "Scale",
+  "museummannequins.offset": "Height",
+  "museummannequins.fit_case": "Fit in case",
+  "museummannequins.natural_size": "Natural size",
+  "museummannequins.scale_hint": "Scale: 0.05–8; height: −4–8 blocks"
 }
